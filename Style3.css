@@ -1,0 +1,154 @@
+body {
+    background-color: #259fdc; 
+    font-family: 'Arial', sans-serif;
+    
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /* Prevent scrollbars */
+    animation: snowGlobe 20s linear infinite;
+}
+
+/* Snow Globe Animation */
+@keyframes snowGlobe {
+    0% { background-position: 0 0; }
+    100% { background-position: 100% 100%; }
+}
+
+h1 {
+    font-size: 3rem;
+    margin-top: 2rem;
+    color: #444;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px #ccc;
+    position: relative;
+    overflow: hidden;
+    background-color: #fff;
+    display: inline-block;
+}
+
+h1:hover::after {
+    content: "Simon Says Game";
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(90deg, transparent, #e57373, transparent);
+    animation: hoverEffect 1s linear infinite;
+}
+
+@keyframes hoverEffect {
+    0% { left: -100%; }
+    50% { left: 100%; }
+    100% { left: -100%; }
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    color: #666;
+    letter-spacing: 1px;
+    
+}
+
+/* Scrolling Animation */
+@keyframes scrollText {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+.btn-container {
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+    margin-top: 2rem;
+}
+
+.btn {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    margin: 2.5rem;
+    border: 8px solid #333;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out, background-color 0.5s ease-in-out;
+    animation: rotateBtn 2s linear infinite;
+}
+
+@keyframes rotateBtn {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.btn:hover {
+    transform: scale(1.2);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.red {
+    background-color: #e57373;
+    animation: colorFanRed 3s linear infinite;
+}
+
+.green {
+    background-color: #81c784;
+    animation: colorFanGreen 3s linear infinite;
+}
+
+.yellow {
+    background-color: #ffb74d;
+    animation: colorFanYellow 3s linear infinite;
+}
+
+.purple {
+    background-color: #7986cb;
+    animation: colorFanPurple 3s linear infinite;
+}
+
+/* Color Fan Animation */
+@keyframes colorFanRed {
+    0% { background-color: #e57373; }
+    50% { background-color: #ffb74d; }
+    100% { background-color: #e57373; }
+}
+
+@keyframes colorFanGreen {
+    0% { background-color: #81c784; }
+    50% { background-color: #7986cb; }
+    100% { background-color: #81c784; }
+}
+
+@keyframes colorFanYellow {
+    0% { background-color: #ffb74d; }
+    50% { background-color: #e57373; }
+    100% { background-color: #ffb74d; }
+}
+
+@keyframes colorFanPurple {
+    0% { background-color: #7986cb; }
+    50% { background-color: #81c784; }
+    100% { background-color: #7986cb; }
+}
+
+.flash {
+    background-color: white;
+    animation: wiggle 0.2s ease-in-out infinite;
+}
+
+@keyframes wiggle {
+    0%, 100% { transform: rotate(-3deg); }
+    50% { transform: rotate(3deg); }
+}
+
+.userFlash {
+    background-color: green;
+}

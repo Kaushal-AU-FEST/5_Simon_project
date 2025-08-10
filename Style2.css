@@ -1,0 +1,84 @@
+body {
+    background-image: url("Image4.jpeg");
+    background-size: cover;
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f4f7;
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-top: 2rem;
+    color: #444;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px #ccc;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    color: #666;
+    letter-spacing: 1px;
+}
+
+.btn-container {
+    display: flex;
+    /* flex-wrap: wrap; */
+    justify-content: center;
+    gap: 2.5rem;
+    margin-top: 2rem;
+}
+
+/* .line-one, .line-two {
+    display: flex;
+    gap: 2.5rem;
+} */
+
+.btn {
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    margin: 2.5rem;
+    border: 8px solid #333;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.red {
+    background-color: #e57373;
+}
+
+.green {
+    background-color: #81c784;
+}
+
+.yellow {
+    background-color: #ffb74d;
+}
+
+.purple {
+    background-color: #7986cb;
+}
+
+.flash {
+    background-color: white;
+}
+
+.userFlash {
+    background-color: green;
+}
